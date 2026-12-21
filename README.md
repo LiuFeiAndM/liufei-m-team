@@ -20,3 +20,4 @@ Liu Fei and AI agent M team workspace
 - 固定对话续做
 - 每对话框一角色
 - 不编数据
+- Skill 验收：子代理执行→记录可复现结果→定位失败类型→最小改动→回归测试→验收后固化，细则见 Skill验收流程.md
